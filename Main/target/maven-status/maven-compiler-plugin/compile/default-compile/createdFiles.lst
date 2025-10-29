@@ -1,0 +1,5 @@
+com\company\main\Main.class
+com\company\main\modelo\Producto.class
+com\company\main\modelo\ProductoElectronico.class
+com\company\main\excepciones\InventarioException.class
+com\company\main\modelo\ProductoAlimenticio.class
